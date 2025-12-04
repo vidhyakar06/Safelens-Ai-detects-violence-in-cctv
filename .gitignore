@@ -1,0 +1,11 @@
+# Ignore the configuration file with sensitive data
+config.py
+
+# Ignore python cache files
+__pycache__/
+
+# Ignore large model files
+yolov8n.pt
+
+# Ignore password files
+password.txt
